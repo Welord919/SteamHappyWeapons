@@ -6,7 +6,7 @@ Steam Happy Weapons is a Terraria mod focused on adding unique weapons, summons,
 
 
 
-\\\*\\\*For players:\\\*\\\* This is the source-code repository. For the full mod description, screenshots, release information, and player-facing instructions, visit the \[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3831170514).
+**For players:** This is the source-code repository. For the full mod description, screenshots, release information, and player-facing instructions, visit the \[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3831170514).
 
 
 
