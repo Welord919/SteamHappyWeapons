@@ -1,0 +1,16 @@
+[h1]Bringing more Steam Happy into Terraria![/h1]
+
+Steam Happy Weapons is a Terraria mod focused on adding unique weapons, summons, and themed equipment with their own mechanics and effects based on the :steamhappy: emote.
+
+[h2]Content[/h2]
+
+Steam Happy Summon Staff: Summon a floating Steam Happy that follows you around and will charge up an attack if it sees and enemy and launches itself through targets to deal damage. Its attack speed scales with your Summon attack-speed bonuses.
+
+Steam Happy Buff Painting: A decorative 5×5 painting that provides a special buff to nearby players within 50 tiles.
+
+Steam Happy Buff Buff: While near the painting, Steam Happy weapons gain 25% increased damage, attack speed, and knockback.
+
+
+More Steam Happy and other Steam emote themed weapons, equipment, and content on the way.
+
+This mod is inspired by Steam Happy by[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3251133997] heroic [/url] so shout out to him for me wanting to make this mod

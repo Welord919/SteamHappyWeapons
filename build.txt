@@ -1,0 +1,3 @@
+displayName = Steam Happy Weapons
+author = Welord
+version = 0.1

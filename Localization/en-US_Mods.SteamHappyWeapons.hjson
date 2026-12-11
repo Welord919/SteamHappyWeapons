@@ -1,0 +1,31 @@
+Items: {
+	SteamHappy: {
+		Tooltip:
+			'''
+			Summons a Steam Happy to fight for you
+			Dash attack scales with Summon attack speed
+			'''
+		DisplayName: Steam Happy Staff
+	}
+
+	SteamHappyPainting: {
+		DisplayName: Steam Happy Buff Painting
+		Tooltip: Place to gain the Steam Happy Buff Buff that increases all Steam Happy Weapons damage, attack speed, and knockback.
+	}
+}
+
+Projectiles.SteamHappyMinion.DisplayName: Steam Happy Minion
+
+Buffs: {
+	SteamHappyBuff: {
+		Description: A Steam Happy that is estatic to fight for you!
+		DisplayName: Steam Happy Summon Buff
+	}
+
+	SteamHappyPaintingBuff: {
+		DisplayName: Steam Happy Buff Buff
+		Description: Increases all Steam Happy Weapon's damage, attack speed, and knockback by 25%.
+	}
+}
+
+Tiles.SteamHappyPaintingTile.MapEntry: Steam Happy Buff Painting Tile
